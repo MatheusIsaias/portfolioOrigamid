@@ -1,0 +1,115 @@
+.experience {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 100px;
+}
+
+.experience .subtitle {
+  color: #e0e0e0;
+}
+
+.experience_text {
+  font-size: 1.5rem;
+  line-height: 1.33;
+  max-width: 40ch;
+  margin-bottom: 60px;
+  color: #525252;
+}
+
+.experience_text strong {
+  color: #141414;
+}
+
+.enterprise {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 20px;
+  padding: 20px;
+  background-color: #f5f5f5;
+  margin-bottom: 20px;
+  border-radius: 4px;
+  position: relative;
+}
+
+.enterprise::before {
+  content: "";
+  display: block;
+  background: linear-gradient(#b6f829, #67dd0a);
+  width: 4px;
+  height: 20px;
+  position: absolute;
+  top: 20px;
+  left: -4px;
+}
+
+.enterprise_year {
+  position: absolute;
+  top: 22px;
+  left: -100px;
+  color: #525252;
+  font-size: 0.875rem;
+  text-align: right;
+  width: 80px;
+}
+
+.enterprise_title {
+  font-size: 1.125rem;
+  line-height: 1.1;
+  font-weight: bold;
+}
+
+.enterprise_text {
+  font-size: 0.875rem;
+  line-height: 1.4;
+  color: #525252;
+}
+
+.enterprise_skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-content: start;
+}
+
+.enterprise_skills li {
+  font-size: 0.875rem;
+  line-height: 1.4;
+  border-radius: 4px;
+  background-color: #fff;
+  padding: 5px 10px;
+}
+
+/*RESPONSIVO*/
+
+@media (max-width: 800px) {
+  .experience {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .experience .subtitle {
+    color: #141414;
+  }
+
+  .experience_text {
+    font-size: 1.25rem;
+  }
+
+  .enterprise_year {
+    position: initial;
+    order: 1;
+    width: initial;
+    text-align: left;
+  }
+
+  .enterprise_year::before {
+    content: "Ano: ";
+  }
+}
+
+@media (max-width: 400px) {
+  .enterprise {
+    grid-template-columns: 1fr;
+    gap: 15px 0px;
+  }
+}

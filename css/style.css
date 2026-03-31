@@ -1,0 +1,6 @@
+@import "./global.css"; /*Pagina de estilo global*/
+@import "./header.css"; /*Pagina de estilo do header*/
+@import "./introduction.css"; /*Pagina de estilo da introdução*/
+@import "./experience.css"; /*Pagina de estilo da Experiência*/
+@import "./training.css"; /*Pagina de estilo da Formação*/
+@import "./footer.css"; /*Pagina de estilo do Footer*/
